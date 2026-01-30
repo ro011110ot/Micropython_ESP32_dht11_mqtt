@@ -1,0 +1,21 @@
+[project]
+name = "dht11-mqtt"
+version = "0.1.0"
+description = "ESP32 DHT11 to MQTT bridge"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.ruff]
+# Die Zeilenlänge für Python-Code soll maximal 88 Zeichen betragen
+line-length = 88
+
+[tool.ruff.lint]
+# Aktiviere die Standard-Regeln (E, F) plus Naming (N)
+select = ["E", "F", "N"]
+# Falls du N999 (Ordnername) ignorieren willst, füge es hier hinzu:
+# ignore = ["N999"]
+
+[tool.ruff.lint.isort]
+# Sorgt für saubere Imports
+combine-as-imports = true
